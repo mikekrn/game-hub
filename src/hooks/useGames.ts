@@ -12,7 +12,8 @@ export interface Game {
     id: number;
     name: string;
     background_image: string;
-    platforms: { platform: Platform }[]; // An array of objects, and each object has another object of type Platform
+    parent_platforms: { platform: Platform }[]; // An array of objects, and each object has another object of type Platform
+    metacritic: number;
 }
 
 export interface FetchGamesResponse {

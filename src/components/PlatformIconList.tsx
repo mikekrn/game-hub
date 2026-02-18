@@ -5,6 +5,7 @@ import {
     FaApple,
     FaLinux,
     FaAndroid,
+    FaSteam,
 } from 'react-icons/fa';
 import { MdPhoneIphone } from 'react-icons/md';
 import { SiNintendo } from 'react-icons/si';
@@ -21,24 +22,21 @@ const PlatformIconList = ({ platforms }: Props) => {
     const iconMap: { [key: string]: IconType } = {
         pc: FaWindows,
         playstation: FaPlaystation,
-        playstation2: FaPlaystation,
-        playstation3: FaPlaystation,
-        playstation4: FaPlaystation,
-        playstation5: FaPlaystation,
         xbox: FaXbox,
-        xbox_series_x: FaXbox,
         nintendo: SiNintendo,
         mac: FaApple,
         linux: FaLinux,
         ios: MdPhoneIphone,
         web: BsGlobe,
         android: FaAndroid,
+        steam: FaSteam,
     };
     return (
         <HStack margin={1}>
             {platforms.map((platform) => (
                 <Icon
-                    as={iconMap[platform.slug.replaceAll('-', '_')]}
+                    key={platform.id}
+                    as={iconMap[platform.slug]}
                     color={'gray.500'}
                 />
             ))}
