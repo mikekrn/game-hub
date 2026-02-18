@@ -2,10 +2,17 @@ import { useEffect, useState } from 'react';
 import apiClient from '../services/api-client';
 import { CanceledError } from 'axios';
 
+export interface Platform {
+    id: number;
+    name: string;
+    slug: string;
+}
+
 export interface Game {
     id: number;
     name: string;
     background_image: string;
+    platforms: { platform: Platform }[]; // An array of objects, and each object has another object of type Platform
 }
 
 export interface FetchGamesResponse {
