@@ -28,6 +28,7 @@ const App = () => {
                         onSelectGenre={(selectedGenre) =>
                             setSelectedGenre(selectedGenre)
                         }
+                        selectedGenre={selectedGenre}
                     />
                 </GridItem>
             </Show>
