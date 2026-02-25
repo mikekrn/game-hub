@@ -14,6 +14,7 @@ export interface Game {
     background_image: string;
     parent_platforms: { platform: Platform }[]; // An array of objects, and each object has another object of type Platform
     metacritic: number;
+    rating_top: number;
 }
 
 const useGames = (gameQuery: GameQuery) =>
